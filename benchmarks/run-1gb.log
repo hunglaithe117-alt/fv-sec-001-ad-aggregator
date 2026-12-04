@@ -1,0 +1,80 @@
+=== run 1 ===
+processed 26843544 rows; 50 campaigns; skipped 0 rows; elapsed 25.71s; output: results
+       25.74 real        23.45 user         0.64 sys
+            19496960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2429  page reclaims
+                 165  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+               59307  involuntary context switches
+        411573118511  instructions retired
+         78816057450  cycles elapsed
+            12272704  peak memory footprint
+=== run 2 ===
+processed 26843544 rows; 50 campaigns; skipped 0 rows; elapsed 27.21s; output: results
+       27.31 real        24.01 user         0.75 sys
+            19578880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1948  page reclaims
+                 651  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 106  voluntary context switches
+               94762  involuntary context switches
+        414587398161  instructions retired
+         79708467015  cycles elapsed
+            12370944  peak memory footprint
+=== run 3 ===
+processed 26843544 rows; 50 campaigns; skipped 0 rows; elapsed 25.25s; output: results
+       25.32 real        23.54 user         0.56 sys
+            19742720  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2179  page reclaims
+                 444  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  76  voluntary context switches
+               36845  involuntary context switches
+        412994779324  instructions retired
+         78963121123  cycles elapsed
+            12534848  peak memory footprint
+=== run 4 ===
+processed 26843544 rows; 50 campaigns; skipped 0 rows; elapsed 23.71s; output: results
+       23.81 real        22.83 user         0.49 sys
+            19562496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1953  page reclaims
+                 652  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 105  voluntary context switches
+               20684  involuntary context switches
+        411155945816  instructions retired
+         77542819890  cycles elapsed
+            12354560  peak memory footprint

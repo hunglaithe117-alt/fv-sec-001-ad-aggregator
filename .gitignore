@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+
+# Input dataset
+ad_data.csv
+ad_data.csv.zip
+
+# CLI output directories and reports
+/out/
+/top10_ctr.csv
+/top10_cpa.csv

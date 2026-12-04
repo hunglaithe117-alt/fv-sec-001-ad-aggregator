@@ -1,0 +1,13 @@
+.git/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+ad_data.csv
+ad_data.csv.zip
+benchmarks/
+results/
+out/
